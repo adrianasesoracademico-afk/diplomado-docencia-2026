@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diplomado en Docencia Superior 2026 | CEA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/framer-motion/10.16.4/framer-motion.umd.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            scroll-behavior: smooth;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .tab-active {
+            border-bottom: 3px solid #3b82f6;
+            color: #1e3a8a;
+            font-weight: 700;
+        }
+
+        .module-content {
+            display: none;
+            animation: fadeIn 0.4s ease-out;
+        }
+
+        .module-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .floating-contact {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/50368564793" target="_blank" class="fixed bottom-6 right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-2xl floating-contact hover:bg-green-600 transition-all group">
+        <div class="flex items-center gap-2">
+            <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-500 whitespace-nowrap font-bold text-sm">Consultar con Adrian</span>
+            <i data-lucide="message-circle" class="w-6 h-6"></i>
+        </div>
+    </a>
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-40 w-full glass-card border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+                    <i data-lucide="graduation-cap" class="text-white w-5 h-5"></i>
+                </div>
+                <span class="font-extrabold text-xl tracking-tight text-blue-900">CEA 2026</span>
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-semibold text-slate-600">
+                <a href="#inicio" class="hover:text-blue-600">Inicio</a>
+                <a href="#estructura" class="hover:text-blue-600">Estructura</a>
+                <a href="#modulos" class="hover:text-blue-600">Módulos</a>
+                <a href="#contacto" class="hover:text-blue-600">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="inicio" class="relative overflow-hidden pt-20 pb-16 px-6">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-blue-100/50 via-transparent to-transparent -z-10"></div>
+        <div class="max-w-5xl mx-auto text-center">
+            <span class="inline-block px-4 py-1.5 mb-6 text-sm font-bold tracking-wider text-blue-700 uppercase bg-blue-100 rounded-full">Cohorte 2026</span>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tight text-slate-900 leading-tight">
+                Diplomado de <span class="gradient-text">Docencia Superior</span>
+            </h1>
+            <p class="text-xl text-slate-600 mb-10 max-w-3xl mx-auto leading-relaxed">
+                Potencia tu perfil profesional integrando la socioformación, metodologías ágiles y tecnología educativa avanzada.
+            </p>
+            <div class="flex flex-wrap justify-center gap-6">
+                <div class="flex items-center gap-3 bg-white px-6 py-4 rounded-2xl shadow-sm border border-slate-100">
+                    <i data-lucide="calendar" class="text-blue-600 w-6 h-6"></i>
+                    <div class="text-left">
+                        <p class="text-xs text-slate-400 font-bold uppercase">Duración</p>
+                        <p class="font-bold text-slate-800">20 Semanas</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 bg-white px-6 py-4 rounded-2xl shadow-sm border border-slate-100">
+                    <i data-lucide="award" class="text-blue-600 w-6 h-6"></i>
+                    <div class="text-left">
+                        <p class="text-xs text-slate-400 font-bold uppercase">Certificación</p>
+                        <p class="font-bold text-slate-800">160 Horas</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 bg-white px-6 py-4 rounded-2xl shadow-sm border border-slate-100">
+                    <i data-lucide="laptop" class="text-blue-600 w-6 h-6"></i>
+                    <div class="text-left">
+                        <p class="text-xs text-slate-400 font-bold uppercase">Modalidad</p>
+                        <p class="font-bold text-slate-800">Híbrida / Virtual</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estructura Visual -->
+    <section id="estructura" class="py-16 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">Cronograma Inteligente "4+1"</h2>
+                <p class="text-slate-500">Cada módulo está diseñado para garantizar que asimiles el contenido sin estrés.</p>
+            </div>
+            
+            <div class="relative flex flex-col md:flex-row gap-4 justify-between items-center max-w-4xl mx-auto">
+                <!-- Línea de conexión móvil -->
+                <div class="absolute left-1/2 top-0 bottom-0 w-1 bg-slate-100 md:hidden -translate-x-1/2"></div>
+                
+                <!-- Semanas 1-4 -->
+                <div class="z-10 bg-slate-50 p-6 rounded-2xl border-2 border-slate-200 text-center flex-1 w-full md:w-auto">
+                    <div class="w-12 h-12 bg-blue-600 text-white rounded-xl flex items-center justify-center mx-auto mb-4 font-bold">1-4</div>
+                    <h3 class="font-bold text-slate-900">Clases Magistrales</h3>
+                    <p class="text-sm text-slate-500 mt-2">Sesiones sincrónicas (50 min), contenido interactivo y actividades prácticas.</p>
+                </div>
+
+                <div class="z-10 text-blue-400 hidden md:block">
+                    <i data-lucide="arrow-right" class="w-8 h-8"></i>
+                </div>
+
+                <!-- Semana 5 -->
+                <div class="z-10 bg-blue-50 p-6 rounded-2xl border-2 border-blue-200 text-center flex-1 w-full md:w-auto">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mx-auto mb-4 font-bold italic">5</div>
+                    <h3 class="font-bold text-blue-900 italic">Semana de Recuperación</h3>
+                    <p class="text-sm text-blue-700/70 mt-2">Espacio dedicado para nivelar actividades y retroalimentación personalizada.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Explorer -->
+    <section id="modulos" class="py-20 px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="flex flex-col md:flex-row gap-12">
+                
+                <!-- Sidebar Tabs -->
+                <div class="md:w-1/3">
+                    <h2 class="text-3xl font-bold mb-8 text-slate-900 leading-tight">Explora el <br>Contenido Curricular</h2>
+                    <div class="flex md:flex-col gap-2 overflow-x-auto md:overflow-visible pb-4 md:pb-0 no-scrollbar">
+                        <button onclick="showModule(1)" id="tab1" class="tab-btn px-6 py-4 rounded-xl text-left whitespace-nowrap transition-all border border-transparent bg-white shadow-sm hover:shadow-md active-tab">
+                            <span class="block text-xs font-bold uppercase text-slate-400">Módulo I</span>
+                            <span class="font-bold">Socioformación</span>
+                        </button>
+                        <button onclick="showModule(2)" id="tab2" class="tab-btn px-6 py-4 rounded-xl text-left whitespace-nowrap transition-all border border-transparent bg-white shadow-sm hover:shadow-md">
+                            <span class="block text-xs font-bold uppercase text-slate-400">Módulo II</span>
+                            <span class="font-bold">Metodologías</span>
+                        </button>
+                        <button onclick="showModule(3)" id="tab3" class="tab-btn px-6 py-4 rounded-xl text-left whitespace-nowrap transition-all border border-transparent bg-white shadow-sm hover:shadow-md">
+                            <span class="block text-xs font-bold uppercase text-slate-400">Módulo III</span>
+                            <span class="font-bold">Innovación</span>
+                        </button>
+                        <button onclick="showModule(4)" id="tab4" class="tab-btn px-6 py-4 rounded-xl text-left whitespace-nowrap transition-all border border-transparent bg-white shadow-sm hover:shadow-md">
+                            <span class="block text-xs font-bold uppercase text-slate-400">Módulo IV</span>
+                            <span class="font-bold">Evaluación</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Module Details -->
+                <div class="md:w-2/3 glass-card p-8 md:p-10 rounded-3xl shadow-xl min-h-[400px]">
+                    
+                    <!-- Content M1 -->
+                    <div id="module1" class="module-content active">
+                        <h3 class="text-2xl font-extrabold text-blue-900 mb-4">Socioformación en Educación Superior</h3>
+                        <p class="text-slate-600 mb-8 italic">El rol del docente como líder educativo y agente de cambio ante los retos de la globalización y la tecnología.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-slate-800 flex items-center gap-2"><i data-lucide="book-open" class="w-4 h-4 text-blue-500"></i> Ejes Temáticos</h4>
+                                <ul class="space-y-3 text-sm text-slate-600">
+                                    <li class="flex items-start gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-blue-300 mt-0.5"></i> Retos del Siglo XXI</li>
+                                    <li class="flex items-start gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-blue-300 mt-0.5"></i> Inclusión Educativa y DUA</li>
+                                    <li class="flex items-start gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-blue-300 mt-0.5"></i> Competencias Socioemocionales</li>
+                                </ul>
+                            </div>
+                            <div class="bg-blue-50 p-6 rounded-2xl">
+                                <h4 class="font-bold text-blue-900 mb-2">Meta</h4>
+                                <p class="text-sm text-blue-800/80">Interactuar con herramientas digitales que coadyuven a tu praxis pedagógica en cualquier modalidad.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Content M2 -->
+                    <div id="module2" class="module-content">
+                        <h3 class="text-2xl font-extrabold text-blue-900 mb-4">Metodologías y Estrategias Activas</h3>
+                        <p class="text-slate-600 mb-8 italic">Diseño de experiencias de aprendizaje basadas en proyectos y retos reales.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-slate-800 flex items-center gap-2"><i data-lucide="layers" class="w-4 h-4 text-blue-500"></i> Estrategias Clave</h4>
+                                <ul class="space-y-3 text-sm text-slate-600">
+                                    <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500 mt-0.5"></i> Aprendizaje Basado en Proyectos (ABPr)</li>
+                                    <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500 mt-0.5"></i> Gamificación y Design Thinking</li>
+                                    <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500 mt-0.5"></i> Aprendizaje Basado en Problemas (ABP)</li>
+                                </ul>
+                            </div>
+                            <div class="bg-indigo-50 p-6 rounded-2xl">
+                                <h4 class="font-bold text-indigo-900 mb-2">Enfoque</h4>
+                                <p class="text-sm text-indigo-800/80">Planificar y aplicar metodologías innovadoras para el desarrollo de competencias transversales.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Content M3 -->
+                    <div id="module3" class="module-content">
+                        <h3 class="text-2xl font-extrabold text-blue-900 mb-4">Innovación Didáctica en el Aula</h3>
+                        <p class="text-slate-600 mb-8 italic">Fortalecimiento de la comunicación efectiva y uso de tecnologías digitales avanzadas.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-slate-800 flex items-center gap-2"><i data-lucide="monitor" class="w-4 h-4 text-blue-500"></i> Herramientas</h4>
+                                <ul class="space-y-3 text-sm text-slate-600">
+                                    <li class="flex items-start gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-blue-300 mt-0.5"></i> Flipped Classroom</li>
+                                    <li class="flex items-start gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-blue-300 mt-0.5"></i> Comunicación Verbal y No Verbal</li>
+                                    <li class="flex items-start gap-2"><i data-lucide="chevron-right" class="w-4 h-4 text-blue-300 mt-0.5"></i> Apps Educativas Interactivas</li>
+                                </ul>
+                            </div>
+                            <div class="bg-cyan-50 p-6 rounded-2xl">
+                                <h4 class="font-bold text-cyan-900 mb-2">Impacto</h4>
+                                <p class="text-sm text-cyan-800/80">Crear ambientes de aprendizaje dinámicos y dominar la oratoria pedagógica moderna.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Content M4 -->
+                    <div id="module4" class="module-content">
+                        <h3 class="text-2xl font-extrabold text-blue-900 mb-4">Evaluación por Competencias y Agilidad</h3>
+                        <p class="text-slate-600 mb-8 italic">Diseño de evaluaciones auténticas e integración de marcos de trabajo ágiles.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-slate-800 flex items-center gap-2"><i data-lucide="trending-up" class="w-4 h-4 text-blue-500"></i> Marcos Ágiles</h4>
+                                <ul class="space-y-3 text-sm text-slate-600">
+                                    <li class="flex items-start gap-2"><i data-lucide="zap" class="w-4 h-4 text-yellow-500 mt-0.5"></i> SCRUM y KANBAN en Educación</li>
+                                    <li class="flex items-start gap-2"><i data-lucide="zap" class="w-4 h-4 text-yellow-500 mt-0.5"></i> Diseño de Rúbricas Inteligentes</li>
+                                    <li class="flex items-start gap-2"><i data-lucide="zap" class="w-4 h-4 text-yellow-500 mt-0.5"></i> Analítica del Aprendizaje</li>
+                                </ul>
+                            </div>
+                            <div class="bg-amber-50 p-6 rounded-2xl">
+                                <h4 class="font-bold text-amber-900 mb-2">Visión</h4>
+                                <p class="text-sm text-amber-800/80">Tomar decisiones pedagógicas basadas en datos y retroalimentación constante.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contacto" class="bg-slate-900 text-white pt-20 pb-10 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16 mb-16">
+                <div>
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
+                            <i data-lucide="graduation-cap" class="text-white w-6 h-6"></i>
+                        </div>
+                        <span class="font-extrabold text-2xl tracking-tight">CEA <span class="text-blue-400">2026</span></span>
+                    </div>
+                    <p class="text-slate-400 mb-8 max-w-sm">Un programa formativo integral para líderes educativos que buscan la excelencia en la Educación Superior.</p>
+                </div>
+
+                <!-- Tarjeta Adrian Martinez -->
+                <div class="glass-card bg-white/5 border-white/10 p-8 rounded-3xl relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-blue-600/10 rounded-full -translate-y-16 translate-x-16"></div>
+                    <h4 class="text-xl font-bold mb-2">Asesoría Personalizada</h4>
+                    <p class="text-blue-400 font-bold mb-6">Adrian Martinez</p>
+                    <p class="text-sm text-slate-400 mb-6 uppercase tracking-widest font-bold">Asesor de aprendizaje virtual</p>
+                    
+                    <div class="space-y-4">
+                        <a href="mailto:adrian.martinez@uees.edu.sv" class="flex items-center gap-3 text-slate-200 hover:text-white transition-colors">
+                            <i data-lucide="mail" class="w-5 h-5 text-blue-400"></i>
+                            adrian.martinez@uees.edu.sv
+                        </a>
+                        <a href="https://wa.me/50368564793" target="_blank" class="flex items-center gap-3 text-slate-200 hover:text-white transition-colors">
+                            <i data-lucide="message-square" class="w-5 h-5 text-green-400"></i>
+                            WhatsApp: 6856-4793
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 pt-10 text-center flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-500 text-sm italic">Socioformación & Competencias</p>
+                <p class="text-slate-500 text-sm">&copy; 2026 CEA. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Tab Switching Logic
+        function showModule(index) {
+            // Update contents
+            document.querySelectorAll('.module-content').forEach((el, i) => {
+                if (i + 1 === index) {
+                    el.classList.add('active');
+                } else {
+                    el.classList.remove('active');
+                }
+            });
+
+            // Update tab styling
+            document.querySelectorAll('.tab-btn').forEach((btn, i) => {
+                if (i + 1 === index) {
+                    btn.classList.add('border-blue-500', 'bg-blue-50', 'ring-2', 'ring-blue-100');
+                    btn.querySelector('span:last-child').classList.add('text-blue-800');
+                } else {
+                    btn.classList.remove('border-blue-500', 'bg-blue-50', 'ring-2', 'ring-blue-100');
+                    btn.querySelector('span:last-child').classList.remove('text-blue-800');
+                }
+            });
+        }
+
+        // Initialize first tab
+        window.onload = () => showModule(1);
+    </script>
+</body>
+</html>
